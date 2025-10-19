@@ -1,15 +1,8 @@
-import styles from './App.module.css';
-import { useState } from 'react';
+import RegisterPage from './pages/RegisterPage'
 
-const App = () => {
+export default function App() {
+  return <RegisterPage />
+}
 
 
 
-	return (
-		<>
-			
-		</>
-	);
-};
-
-export default App;

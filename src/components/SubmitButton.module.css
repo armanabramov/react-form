@@ -1,0 +1,21 @@
+.submit-btn {
+  padding: 10px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(37,99,235,0.12);
+  transition: transform .06s, opacity .12s;
+}
+
+.submit-btn:hover:not([disabled]) {
+  transform: translateY(-1px);
+}
+
+.submit-btn[disabled] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
