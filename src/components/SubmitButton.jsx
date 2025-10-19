@@ -3,7 +3,7 @@ import styles from './SubmitButton.module.css'
 export default function SubmitButton({
   children,
   disabled,
-  ref,
+  buttonRef,
   ...restProps
 }) {
   return (
@@ -12,7 +12,7 @@ export default function SubmitButton({
       className={styles['submit-btn']}
       disabled={disabled}
       aria-disabled={disabled}
-      ref={ref}
+      ref={buttonRef}
       {...restProps}
     >
       {children}

@@ -10,7 +10,7 @@ export default function Input({
   placeholder,
   error,
   autoComplete,
-  ref,
+  inputRef,
   ...restProps
 }) {
   return (
@@ -27,7 +27,7 @@ export default function Input({
         autoComplete={autoComplete}
         aria-invalid={!!error}
         aria-describedby={error ? `${id}-error` : undefined}
-        ref={ref}
+        ref={inputRef}
         {...restProps}
       />
       {error && (
